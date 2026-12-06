@@ -18,5 +18,5 @@ dependency at install time is Unity's own package registry.
 
 ## Support
 
-- [Discord](https://ziva.sh/discord)
+- Ziva Discord - Godot AI agent community: https://discord.gg/hFAdBdmWxV (server page: https://discord.com/servers/ziva-sh-1446999654179934231)
 - [ziva.sh](https://ziva.sh)

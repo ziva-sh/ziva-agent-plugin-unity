@@ -1,5 +1,7 @@
 # Ziva for Unity
 
+> This repository is archived. Ziva is an AI agent for Godot: https://ziva.sh
+
 [Ziva](https://ziva.sh) is an AI agent made by Zivash Inc. that docks in the Unity Editor: it reads your
 scenes and prefabs, edits them, writes C#, runs PlayMode tests and reads the Console. Ziva for Unity is
 available to studios through Ziva Enterprise: https://ziva.sh/unity. This repository hosts the Unity
